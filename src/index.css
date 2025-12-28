@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 88%;
+    /* Prevent any overflow */
+}
+html::-webkit-scrollbar {
+    display: none;
+}
+.container1{
+    max-width: 80%;
+}
+
+@media only screen and (max-width: 400px) {
+    html {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (min-width: 401px) and (max-width: 769px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+@media only screen and (min-width: 770px) and (max-width: 863px) {
+    html {
+        font-size: 8px;
+    }
+}
+
+@media only screen and (min-width: 864px) and (max-width: 910px) {
+    html {
+        font-size: 8.5px;
+    }
+}
+
+@media only screen and (min-width: 910px) and (max-width: 976px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 977px) and (max-width: 993px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 994px) and (max-width: 1023px) {
+    html {
+        font-size: 10px;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1099px) {
+    html {
+        font-size: 10.7px;
+    }
+}
+
+@media only screen and (min-width: 1100px) and (max-width: 1250px) {
+    html {
+        font-size: 12px;
+    }
+}
+
+@media only screen and (min-width: 1251px) and (max-width: 1281px) {
+    html {
+        font-size: 12.5px;
+    }
+}
+
+@media only screen and (min-width: 1282px) and (max-width: 1365px) {
+    html {
+        font-size: 13px;
+    }
+}
+
+@media only screen and (min-width: 1366px) and (max-width: 1400px) {
+    html {
+        font-size: 13.5px;
+    }
+}
+
+@media only screen and (min-width: 1401px) and (max-width: 1534px) {
+    html {
+        font-size: 15px;
+    }
+}
+
+@media only screen and (min-width: 1535px) and (max-width: 1600px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+@media only screen and (min-width: 1601px) and (max-width: 1800px) {
+    html {
+        font-size: 16.5px;
+    }
+}
+
+@media only screen and (min-width: 1801px) and (max-width: 2000px) {
+    html {
+        font-size: 18.7px;
+    }
+}
+
+@media only screen and (min-width: 2001px) and (max-width: 2200px) {
+    html {
+        font-size: 20px;
+    }
+}
+
+@media only screen and (min-width: 2201px) and (max-width: 2500px) {
+    html {
+        font-size: 22px;
+    }
+}
+
+@media only screen and (min-width: 2501px) and (max-width: 2800px) {
+    html {
+        font-size: 26px;
+    }
+}
+
+@media only screen and (min-width: 2801px) and (max-width: 3000px) {
+    html {
+        font-size: 30px;
+    }
+}
+
+@media only screen and (min-width: 3001px) and (max-width: 3200px) {
+    html {
+        font-size: 30px;
+    }
+}
+
+@media only screen and (min-width: 3201px) and (max-width: 35000px) {
+    html {
+        font-size: 33px;
+    }
+}
+
+@media only screen and (min-width: 3501px) {
+    html {
+        font-size: 45px;
+    }
+}
+
+.numb {
+  -webkit-text-stroke: 1px #333333;
+}
+.numb2{
+      -webkit-text-stroke:  #EF5CA2;
+
+}
+/* styles.css */
+.swiper-pagination-bullet {
+  background-color: white !important;
+  opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #EF5CA2 !important;
+}
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  margin: 0 4px !important; /* horizontal spacing between bullets */
+}
+/*css for botton next and button prev in singlePorject component*/
+  .swiper-button-next, .swiper-button-prev {
+    --swiper-navigation-size: 30px; /* Size of the arrows */
+    --swiper-navigation-color: white; /* Color of the arrows */
+    width: 50px; /* Custom width */
+    height: 50px; /* Custom height */
+    border-radius: 50%; /* Makes it circular */
+    padding: 10px; /* Space around the arrow */
+    transition: all 0.3s ease; /* Smooth hover effect */
+  }
+/* HTML: <div class="loader"></div> */
+/* HTML: <div class="loader"></div> */
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    /* Limit to 3 lines */
+    overflow: hidden;
+    /* Show ellipsis (...) */
+}
